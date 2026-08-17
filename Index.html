@@ -1,3 +1,167 @@
-# GitHub-projects-
-my new GitHub projects 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo & Color Layout</title>
 
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #7b1fa2;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* Main section */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .intro {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+
+        /* Photo layout */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: #4a148c;
+            padding: 15px 15px 5px;
+        }
+
+        .card p {
+            padding: 10px 15px 20px;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #311b92;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Photo Website</h1>
+        <p>A simple HTML layout with photos and colors</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Photos</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="intro">
+            <h2>Beautiful Places</h2>
+            <p>Explore some beautiful photographs.</p>
+        </section>
+
+        <section class="gallery">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Beach">
+                <h2>Beach</h2>
+                <p>A beautiful beach with blue water.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+                     alt="Mountain">
+                <h2>Mountain</h2>
+                <p>A peaceful mountain landscape.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+                     alt="Forest">
+                <h2>Forest</h2>
+                <p>A green and beautiful forest.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Photo Website</p>
+    </footer>
+
+</body>
+</html>
